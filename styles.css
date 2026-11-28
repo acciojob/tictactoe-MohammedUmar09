@@ -21,7 +21,9 @@
 	border-radius: 20px;
 	background-color: white;
 }
-#submit
+#submit:hover{
+	background-color: lightblue;
+}
 #grid{
 	width: 300px;
 	display: flex;
