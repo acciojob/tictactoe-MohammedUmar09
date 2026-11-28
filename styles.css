@@ -1,1 +1,47 @@
 /*  your css code here. If applicable */
+.container{
+	display: flex;
+	flex-direction: column;
+	border: 1px solid black;
+	align-items: center;
+}
+.player-div{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 15px;
+	margin-bottom: 20px;
+}
+#player-1, #player-2{
+	height: 25px;
+}
+#submit{
+	padding: 10px 50px 10px 50px;
+	border: 1px solid black;
+	border-radius: 20px;
+	background-color: white;
+}
+#submit
+#grid{
+	width: 300px;
+	display: flex;
+	flex-direction: column;
+}
+
+.row{
+	display: flex;
+}
+
+.cell{
+	width: 100px;
+	height: 100px;
+	background-color: orange;
+	border: 1px solid black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.symbol, h1{
+	font-family: 'Knewave', cursive;
+	font-size: 40px; 
+}
