@@ -1,11 +1,17 @@
 //your JS code here. If required.
 let gameOver = false;
+let player1 = "";
+let player2 = "";
 let currentPlayer = "";
+
 let count = 0;
 
-function startFunc(player1, player2){
+function startFunc(p1, p2){ 
+
 	count = 0;
-	gameOver = false;
+	player1 = p1;
+	player2 = p2;
+	
 	currentPlayer = player1;
 	
 	let heading = document.querySelector(".message");
