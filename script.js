@@ -106,9 +106,12 @@ function checkWinner(){
 		let cell3 = document.getElementById(c).querySelector(".symbol").innerHTML;
 	
 		if(cell1 != "" && cell1===cell2 && cell2===cell3){
+			document.getElementById(a).style.backgroundColor = "red";
+			document.getElementById(b).style.backgroundColor = "red";
+			document.getElementById(c).style.backgroundColor = "red";
+			
 			return true;
 		}
 	}
 	return false;
-
 }
