@@ -19,7 +19,7 @@
 			<label for="player-2">Player 2</label>
 			<input type="text" id="player-2" placeholder="enter name" required>
 		</div>
-		<input onclick="startFunc()" type="submit" id="submit" value="Start Game">
+		<input onclick="startFunc(document.getElementById('player-1').value, document.getElementById('player-2').value)" type="submit" id="submit" value="Start Game">
 
 		<div class="message"></div>
 		<div id="grid"></div>
